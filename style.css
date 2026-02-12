@@ -1,0 +1,85 @@
+*{ background-color: #000;
+
+}
+
+.titulo {
+margin: 20px;
+;
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: rgb(255, 255, 255);
+}
+.noticia2 {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: rgb(255, 255, 255);
+}
+
+.lateral {
+background-color: darkblue;
+color: #fff;
+padding: 10px;
+
+}
+
+
+
+.inicio {
+background-color: #000;
+color: #fff;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+font-size: 26px;
+font-weight: bold;
+}
+
+.menu {
+    justify-content: space-between;
+display: flex;
+gap: 20px;
+cursor: pointer;
+color: aliceblue;
+
+}
+
+
+
+
+.banner {
+background-color: darkblue;
+color: rgb(250, 250, 250);
+padding: 20px;
+font-size: 22px;
+font-weight: bold;
+}
+
+
+.material {
+display: flex;
+gap: 20px;
+padding: 20px;
+}
+
+.noticia1 {
+width: 80%;
+}
+
+.imagem {
+background-color: #000000;
+height: 350px;
+margin-bottom: 15px;
+width: 500px;
+}
+
+.categoria {
+color: #1d0db1;
+font-weight: bold;
+margin-bottom: 10px;
+}
